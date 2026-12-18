@@ -4,7 +4,7 @@
 
 Principal Investigator: Dr. Abhiyan Pandit, Assistant Professor of Physics
 
-[Visit our research group website](https://apandit2021.github.io/Pandit-Computational-Materials-Lab/)
+[Visit our Research Group website](https://apandit2021.github.io/Pandit-Computational-Materials-Lab/)
 
 ## Research Overview
 
