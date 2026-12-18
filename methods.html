@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Density functional theory, electronic structure, lattice dynamics, elasticity, transport and AI methods.">
+<title>Methods &amp; Code | Pandit Computational Materials Physics Group</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap headrow"><a class="brand" href="index.html"><span class="brandline">PANDIT GROUP</span><span class="brandsub">Computational Materials Physics</span></a><div class="affiliation">Clark Atlanta University<br>Department of Physics</div></div>
+<nav class="wrap menu" aria-label="Main navigation"><a href="index.html">Home</a><a href="research.html">Research</a><a aria-current="page" href="methods.html">Methods &amp; Code</a><a href="people.html">People</a><a href="publications.html">Publications</a><a href="join.html">Join &amp; Contact</a></nav></header>
+<main id="main">
+<section class="wrap pagetop"><p class="eyebrow">Methods & Code</p><h1>Computational methods</h1><p class="lead">We use physically interpretable simulations, convergence tests and cross-validation to connect atomic structure with measurable properties.</p></section>
+<section class="wrap section"><div class="method-list">
+<article><h3>Crystal structure and electronic structure</h3><p>Relax lattice parameters and atomic coordinates using density functional theory (DFT). Analyze energy bands, densities of states, charge density, electron localization and bonding through orbital-resolved methods.</p><span class="tooltext">Quantum ESPRESSO · VASP · SIESTA · LOBSTER · Bader</span></article>
+<article><h3>Phase stability and transitions</h3><p>Compare enthalpies <i>H</i> = <i>E</i> + <i>PV</i> at a common pressure. Construct formation-enthalpy convex hulls to check competing phases and use vibrational contributions when estimating finite-temperature stability.</p><span class="tooltext">DFT · structure searches · phonons · thermodynamics</span></article>
+<article><h3>Elastic properties</h3><p>Apply symmetry-selected strains and calculate stresses. Evaluate second-, third- and fourth-order elastic constants and check mechanical stability, symmetry, and independent stress–strain curves.</p><span class="tooltext">xPK2x · hoecs · Python · Fortran</span></article>
+<article><h3>Lattice dynamics and heat transport</h3><p>Analyze phonon dispersions, anharmonicity, lifetimes and lattice thermal conductivity. Use self-consistent phonons when temperature-induced frequency changes are important, and the Boltzmann transport equation to model heat flow.</p><span class="tooltext">Phonon calculations · anharmonic lattice dynamics · transport</span></article>
+<article><h3>Electronic transport and thermoelectrics</h3><p>Evaluate the Seebeck coefficient, electrical conductivity and thermal conductivity as functions of temperature, carrier concentration and direction.</p><div class="equations"><span>Power factor = S²σ</span><span>zT = S²σT / (κ<sub>l</sub> + κ<sub>e</sub>)</span></div><p>Device efficiency additionally depends on the thermal boundary conditions, electrical load and contact resistances.</p></article>
+<article><h3>Physics-informed AI and MLIPs</h3><p><a href="https://github.com/microsoft/mattergen">MatterGen</a> proposes candidate structures; <a href="https://github.com/microsoft/mattersim">MatterSim</a> estimates energies, forces and stresses for initial screening. Independent DFT tests and physical stability criteria guide selection.</p><span class="tooltext">Generative models · learned interatomic potentials · DFT validation</span></article>
+</div></section>
+<section class="wrap section"><h2>Research software</h2><p>Contributions to higher-order elasticity software and computational research workflows.</p><div class="cards"><article class="card"><h3>xPK2x</h3><p>Stress-based extraction of higher-order elastic constants.</p><a href="https://github.com/abongiox/xPK2x">Repository →</a></article><article class="card"><h3>hoecs</h3><p>Fortran module for higher-order elastic constants.</p><a href="https://github.com/abongiox/hoecs">Repository →</a></article><article class="card"><h3>Research code</h3><p>Selected scripts, data-analysis workflows and projects.</p><a href="https://github.com/apandit2021">Dr. Pandit on GitHub →</a></article></div></section>
+</main>
+<footer><div class="wrap footerrow"><div><strong>Pandit Computational Materials Physics Group</strong><p>Department of Physics, Clark Atlanta University<br>Atlanta, Georgia, USA</p></div><div><a href="mailto:apandit@cau.edu">apandit@cau.edu</a><br><a href="join.html">Visit and contact</a><br><a href="https://github.com/apandit2021">Research code on GitHub</a></div></div></footer>
+</body>
+</html>
