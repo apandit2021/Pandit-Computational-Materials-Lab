@@ -81,3 +81,40 @@ footer a{color:#f0e9e8}footer p{margin:10px 0 0;color:#c9d4d2}
 @media(max-width:800px){.wrap{width:calc(100% - 2rem)}.menu{gap:0 18px}.menu a{padding:10px 0;font-size:13px}.hero-grid,.research-section,.feature,.profile-detail,.contact{grid-template-columns:1fr;gap:24px}.hero-grid{padding:42px 0}.hero-figure{max-width:620px}.desktop{display:none}.cards,.compact{grid-template-columns:1fr}.cards.two,.method-list{grid-template-columns:1fr}.section{padding:32px 0}.profile{grid-template-columns:150px 1fr;gap:20px}.portrait img{height:200px}.bandrow{align-items:flex-start;flex-direction:column}.sectionhead{align-items:flex-start}.footerrow{flex-direction:column}.pagetop{padding-top:35px}}
 @media(max-width:450px){.affiliation{font-size:11px}.brandline{font-size:16px}.brandsub{font-size:11px}.headrow{gap:10px}.profile{grid-template-columns:1fr}.portrait{width:210px}.portrait img{height:250px}.pub{grid-template-columns:1fr;gap:4px}.barrow{grid-template-columns:65px minmax(0,1fr) 36px;gap:6px}.axis{margin-left:71px;margin-right:42px}.sectionhead{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Homepage research gallery and faculty profile */
+:root{--width:1200px}
+.updated-hero{grid-template-columns:1.05fr 1fr;gap:44px;padding-block:47px}
+.updated-hero h1{font-size:clamp(2.6rem,5vw,4.4rem);line-height:1.08}
+.hero-subtitle{font-size:1.27rem;line-height:1.5;font-weight:600;color:var(--red);margin-bottom:16px}
+.hero-visuals{display:grid;gap:13px;min-width:0}
+.hero-visuals .hero-figure{padding:13px 16px 10px;border-radius:7px}
+.hero-visuals figcaption{margin-top:7px;font-size:12px}
+.hero-visuals img{width:100%;height:auto}
+.research-cards .card{border-top:3px solid var(--red);border-radius:4px;padding:23px}
+.highlights{background:#f6f8f8;border-block:1px solid var(--line)}
+.intro{color:var(--slate);margin:0 0 24px;max-width:890px}
+.highlight-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:21px}
+.highlight-card{background:white;border:1px solid var(--line);border-radius:7px;display:flex;flex-direction:column;overflow:hidden}
+.highlight-card figure{padding:16px 16px 12px;border-bottom:1px solid var(--line)}
+.highlight-card figure img{width:100%;height:205px;object-fit:contain;object-position:center}
+.highlight-card figcaption{font-size:12px;min-height:56px;margin-top:8px}
+.highlight-copy{padding:18px 20px 22px;display:flex;flex-direction:column;flex:1}
+.highlight-copy h3{font-size:1.12rem;margin-bottom:10px}
+.highlight-copy p{font-size:15px;color:var(--slate)}
+.highlight-copy a{font-size:13px;font-weight:600}
+.home-profile{display:grid;grid-template-columns:190px 1fr;gap:34px;align-items:start}
+.home-portrait img{width:100%;height:240px;object-fit:cover;object-position:center 36%}
+.home-profile h2{margin-bottom:7px}
+.home-profile .position{margin-bottom:16px}
+.subhead{margin-top:28px;font-size:1.22rem}
+.mentoring-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mentoring-grid article{border:1px solid var(--line);padding:18px;border-radius:6px}
+.mentoring-grid h4{margin:0 0 10px;color:var(--ink);font-size:1rem}
+.mentoring-grid p{margin:0;color:var(--slate);font-size:15px}
+@media(max-width:950px){.highlight-grid{gap:14px}.highlight-card figure img{height:175px}.updated-hero{gap:26px}.highlight-copy{padding:15px}}
+@media(max-width:800px){.updated-hero{grid-template-columns:1fr;gap:18px}.hero-visuals{max-width:640px}.highlight-grid,.mentoring-grid{grid-template-columns:1fr}.highlight-card figure img{height:auto;max-height:270px}.highlight-card figcaption{min-height:0}.highlight-copy{padding:20px}.home-profile{grid-template-columns:140px 1fr;gap:22px}.home-portrait img{height:180px}}
+@media(max-width:480px){.home-profile{grid-template-columns:1fr}.home-portrait{max-width:190px}.home-portrait img{height:220px}.hero-visuals .hero-figure{padding:10px}.hero-subtitle{font-size:1.08rem}}
+.figure-link{display:block}
+.figure-link:hover{outline:2px solid #c3d3d5;outline-offset:3px}
+.resources{border-top:1px solid var(--line)}
